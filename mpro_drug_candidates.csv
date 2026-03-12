@@ -1,0 +1,7 @@
+compound_id,name,smiles,molecular_weight,logP,hbd,hba,rotatable_bonds,docking_score,rmsd_protein,rmsd_ligand,binding_stable,key_interactions,mm_gbsa,ic50_predicted,drug_like,mechanism,passes_lipinski,passes_veber,docking_category,composite_score
+CPD002,Compound_A,c1ccc2c(c1)cc(n2)NC(=O)Cc3ccc(cc3)Cl,344.8,3.2,2,4,4,-7.8,1.4,1.1,True,"His41,Glu166,Met165",-38.1,0.089,True,Non-covalent,True,True,Hit,-16.136950033224565
+CPD001,Nirmatrelvir,CC1(C2CC1NC(=O)C(F)(F)F)C(=O)NC(CC3CCNC3=O)C#N,499.5,1.8,3,7,6,-8.2,1.2,0.9,True,"Cys145,His41,Glu166",-42.3,0.018,True,Covalent reversible,True,True,Hit,-14.88636252551653
+CPD003,Compound_B,CC(C)CC(NC(=O)OC(C)(C)C)C(=O)NC1CCCC1,342.4,2.1,3,5,5,-7.1,1.8,1.6,True,"Glu166,Gln189,Thr190",-31.2,0.245,True,Non-covalent,True,True,Promising,-14.675830421822663
+CPD004,Compound_C,c1ccc(cc1)CNC(=O)c2ccncc2,242.3,1.4,2,3,3,-6.8,1.9,2.1,True,"His41,Cys145",-28.9,0.412,True,Non-covalent,True,True,Promising,-14.564486080165672
+CPD011,Compound_I,CC1=CC(=CC(=C1)C)NC(=O)c2ccc(cc2)F,257.3,3.1,2,3,3,-6.5,2.0,2.4,True,"Glu166,Met165",-25.4,0.681,True,Non-covalent,True,True,Promising,-13.815735559563924
+CPD012,Compound_J,O=C(O)c1ccc(cc1)NC(=O)c2cccc(c2)Cl,276.1,2.9,3,5,3,-6.1,2.2,2.8,True,"His41,Glu166",-22.1,1.12,True,Non-covalent,True,True,Promising,-13.126090113350909

@@ -1,0 +1,13 @@
+compound_id,name,smiles,molecular_weight,logP,hbd,hba,rotatable_bonds,docking_score,rmsd_protein,rmsd_ligand,binding_stable,key_interactions,mm_gbsa,ic50_predicted,drug_like,mechanism
+CPD001,Nirmatrelvir,CC1(C2CC1NC(=O)C(F)(F)F)C(=O)NC(CC3CCNC3=O)C#N,499.5,1.8,3,7,6,-8.2,1.2,0.9,True,"Cys145,His41,Glu166",-42.3,0.018,True,Covalent reversible
+CPD002,Compound_A,c1ccc2c(c1)cc(n2)NC(=O)Cc3ccc(cc3)Cl,344.8,3.2,2,4,4,-7.8,1.4,1.1,True,"His41,Glu166,Met165",-38.1,0.089,True,Non-covalent
+CPD003,Compound_B,CC(C)CC(NC(=O)OC(C)(C)C)C(=O)NC1CCCC1,342.4,2.1,3,5,5,-7.1,1.8,1.6,True,"Glu166,Gln189,Thr190",-31.2,0.245,True,Non-covalent
+CPD004,Compound_C,c1ccc(cc1)CNC(=O)c2ccncc2,242.3,1.4,2,3,3,-6.8,1.9,2.1,True,"His41,Cys145",-28.9,0.412,True,Non-covalent
+CPD005,Compound_D,CC(=O)Nc1ccc(cc1)S(=O)(=O)N,214.2,0.3,3,4,1,-5.9,2.1,3.8,False,"Glu166",-18.2,2.340,True,Non-covalent
+CPD006,Compound_E,CCOC(=O)c1ccc(cc1)NC(=O)c2ccccc2,269.3,2.8,2,4,4,-5.2,2.4,5.2,False,"His41",-12.1,8.910,True,Non-covalent
+CPD007,Compound_F,c1ccc(cc1)c2nnc(s2)SCC(=O)O,252.3,1.9,2,4,3,-4.8,2.8,7.1,False,"Cys145",-8.3,24.500,True,Non-covalent
+CPD008,Compound_G,CCCCCCCC(=O)O,144.2,3.4,1,2,6,-3.1,3.2,9.8,False,"None",-2.1,180.000,False,None
+CPD009,Compound_H,c1ccc2c(c1)ccc(=O)o2,146.1,2.1,0,2,0,-4.2,2.6,6.3,False,"His41",-9.8,15.200,False,Non-covalent
+CPD010,Lopinavir_analog,CC(C)CC1CC(=O)NC1C(=O)NC(Cc2ccccc2)CC(O)CC(Cc3ccccc3)NC(=O)c4nc5ccccc5s4,628.8,4.8,4,8,9,-7.9,1.6,1.4,True,"Glu166,Gln189,His41,Met165",-36.8,0.102,False,Non-covalent
+CPD011,Compound_I,CC1=CC(=CC(=C1)C)NC(=O)c2ccc(cc2)F,257.3,3.1,2,3,3,-6.5,2.0,2.4,True,"Glu166,Met165",-25.4,0.681,True,Non-covalent
+CPD012,Compound_J,O=C(O)c1ccc(cc1)NC(=O)c2cccc(c2)Cl,276.1,2.9,3,5,3,-6.1,2.2,2.8,True,"His41,Glu166",-22.1,1.120,True,Non-covalent
